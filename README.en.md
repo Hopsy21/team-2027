@@ -3,7 +3,7 @@
 
 **TEAM 2027** is a Czech 3D animated series where characters from the games by Hoppy_Hopsy21 meet. They argue, cook, race, build a planet out of blocks and wait for the year their games come out.
 
-- **19 episodes**, each in Czech and English
+- **20 episodes**, each in Czech and English
 - original 3D sets, animation, music and sound effects
 - an intro and outro in every video, 1920×1080
 
@@ -147,6 +147,12 @@ The games fight over whose menu tune wins.<br>
 A protest on the square: Fun Factory or VoxelSoftworks?<br>
 <sub>January 19 · 2:33 · <a href="dily/dil-19-en.mp4?raw=true">English</a> · <a href="dily/dil-19-cs.mp4?raw=true">Czech</a></sub>
 </td>
+<td width="50%" valign="top">
+<a href="dily/dil-20-en.mp4"><img src="obrazky/dil-20.webp" width="100%" alt="Episode 20: Who is the real one?"></a><br>
+<b>20. Who is the real one?</b><br>
+Versions 2.0 jump out of a magic mirror. And so do the trains.<br>
+<sub>January 20 · 5:07 · <a href="dily/dil-20-en.mp4?raw=true">English</a> · <a href="dily/dil-20-cs.mp4?raw=true">Czech</a></sub>
+</td>
 </tr>
 </table>
 
@@ -154,7 +160,7 @@ A protest on the square: Fun Factory or VoxelSoftworks?<br>
 
 Episode N comes out on January N, 2027 at 10:00 Czech time.
 
-<p align="center"><img src="obrazky/kalendar-en.webp" width="100%" alt="January 2027 calendar, episodes 1 to 19"></p>
+<p align="center"><img src="obrazky/kalendar-en.webp" width="100%" alt="January 2027 calendar, episodes 1 to 20"></p>
 
 ## Games
 

@@ -3,7 +3,7 @@
 
 **TEAM 2027** is a Czech 3D animated series where characters from the games by Hoppy_Hopsy21 meet. They argue, cook, race, build a planet out of blocks and wait for the year their games come out.
 
-- **21 episodes**, each in Czech and English
+- **22 episodes**, each in Czech and English
 - original 3D sets, animation, music and sound effects
 - an intro and outro in every video, 1920×1080
 
@@ -161,6 +161,12 @@ Versions 2.0 jump out of a magic mirror. And so do the trains.<br>
 Why did the update happen? Somebody very old interrupts the search.<br>
 <sub>January 21 · 4:01 · <a href="dily/dil-21-en.mp4?raw=true">English</a> · <a href="dily/dil-21-cs.mp4?raw=true">Czech</a></sub>
 </td>
+<td width="50%" valign="top">
+<a href="dily/dil-22-en.mp4"><img src="obrazky/dil-22.webp" width="100%" alt="Episode 22: The secret of the soup"></a><br>
+<b>22. The secret of the soup</b><br>
+Bělka comes to the restaurant with a score to settle.<br>
+<sub>January 22 · 4:13 · <a href="dily/dil-22-en.mp4?raw=true">English</a> · <a href="dily/dil-22-cs.mp4?raw=true">Czech</a></sub>
+</td>
 </tr>
 </table>
 
@@ -168,7 +174,7 @@ Why did the update happen? Somebody very old interrupts the search.<br>
 
 Episode N comes out on January N, 2027 at 10:00 Czech time.
 
-<p align="center"><img src="obrazky/kalendar-en.webp" width="100%" alt="January 2027 calendar, episodes 1 to 21"></p>
+<p align="center"><img src="obrazky/kalendar-en.webp" width="100%" alt="January 2027 calendar, episodes 1 to 22"></p>
 
 ## Games
 

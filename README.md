@@ -3,7 +3,7 @@
 
 **TEAM 2027** je český 3D animovaný seriál, ve kterém se potkávají postavy z her od Hoppy_Hopsy21. Hádají se, vaří, závodí, staví planetu z kostek a čekají na rok, kdy jejich hry vyjdou.
 
-- **23 dílů**, každý česky i anglicky
+- **24 dílů**, každý česky i anglicky
 - vlastní 3D scény, animace, hudba a zvuky
 - úvod a závěr v každém videu, rozlišení 1920×1080
 
@@ -164,7 +164,7 @@ Proč vznikl update? Pátrání vyruší někdo hodně starý.<br>
 <td width="50%" valign="top">
 <a href="dily/dil-22-cs.mp4"><img src="obrazky/dil-22.webp" width="100%" alt="Díl 22: Tajemství polévky"></a><br>
 <b>22. Tajemství polévky</b><br>
-Bělka přichází do restaurace a má s někým nevyřízené účty.<br>
+Bětka přichází do restaurace a má s někým nevyřízené účty.<br>
 <sub>22. ledna · 4:13 · <a href="dily/dil-22-cs.mp4?raw=true">česky</a> · <a href="dily/dil-22-en.mp4?raw=true">anglicky</a></sub>
 </td>
 </tr>
@@ -175,6 +175,12 @@ Bělka přichází do restaurace a má s někým nevyřízené účty.<br>
 Shadow D., duchové a stíny přicházejí. A na plátně běží nová hra.<br>
 <sub>23. ledna · 3:58 · <a href="dily/dil-23-cs.mp4?raw=true">česky</a> · <a href="dily/dil-23-en.mp4?raw=true">anglicky</a></sub>
 </td>
+<td width="50%" valign="top">
+<a href="dily/dil-24-cs.mp4"><img src="obrazky/dil-24.webp" width="100%" alt="Díl 24: Malino 1.0 a celá hra"></a><br>
+<b>24. Malino 1.0 a celá hra</b><br>
+Malino 1.0 poprvé vidí všechno, co bude ve hře Copper Dinner.<br>
+<sub>24. ledna · 4:06 · <a href="dily/dil-24-cs.mp4?raw=true">česky</a> · <a href="dily/dil-24-en.mp4?raw=true">anglicky</a></sub>
+</td>
 </tr>
 </table>
 
@@ -182,7 +188,7 @@ Shadow D., duchové a stíny přicházejí. A na plátně běží nová hra.<br>
 
 Díl číslo N vychází N. ledna 2027 v 10:00.
 
-<p align="center"><img src="obrazky/kalendar-cs.webp" width="100%" alt="Kalendář ledna 2027, díly 1 až 23"></p>
+<p align="center"><img src="obrazky/kalendar-cs.webp" width="100%" alt="Kalendář ledna 2027, díly 1 až 24"></p>
 
 ## Hry
 

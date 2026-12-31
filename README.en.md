@@ -3,7 +3,7 @@
 
 **TEAM 2027** is a Czech 3D animated series where characters from the games by Hoppy_Hopsy21 meet. They argue, cook, race, build a planet out of blocks and wait for the year their games come out.
 
-- **23 episodes**, each in Czech and English
+- **24 episodes**, each in Czech and English
 - original 3D sets, animation, music and sound effects
 - an intro and outro in every video, 1920×1080
 
@@ -164,7 +164,7 @@ Why did the update happen? Somebody very old interrupts the search.<br>
 <td width="50%" valign="top">
 <a href="dily/dil-22-en.mp4"><img src="obrazky/dil-22.webp" width="100%" alt="Episode 22: The secret of the soup"></a><br>
 <b>22. The secret of the soup</b><br>
-Bělka comes to the restaurant with a score to settle.<br>
+Bětka comes to the restaurant with a score to settle.<br>
 <sub>January 22 · 4:13 · <a href="dily/dil-22-en.mp4?raw=true">English</a> · <a href="dily/dil-22-cs.mp4?raw=true">Czech</a></sub>
 </td>
 </tr>
@@ -175,6 +175,12 @@ Bělka comes to the restaurant with a score to settle.<br>
 Shadow D., ghosts and shadows arrive. And a new game is on the screen.<br>
 <sub>January 23 · 3:58 · <a href="dily/dil-23-en.mp4?raw=true">English</a> · <a href="dily/dil-23-cs.mp4?raw=true">Czech</a></sub>
 </td>
+<td width="50%" valign="top">
+<a href="dily/dil-24-en.mp4"><img src="obrazky/dil-24.webp" width="100%" alt="Episode 24: Malino 1.0 and the whole game"></a><br>
+<b>24. Malino 1.0 and the whole game</b><br>
+Malino 1.0 sees everything in the game Copper Dinner for the first time.<br>
+<sub>January 24 · 4:06 · <a href="dily/dil-24-en.mp4?raw=true">English</a> · <a href="dily/dil-24-cs.mp4?raw=true">Czech</a></sub>
+</td>
 </tr>
 </table>
 
@@ -182,7 +188,7 @@ Shadow D., ghosts and shadows arrive. And a new game is on the screen.<br>
 
 Episode N comes out on January N, 2027 at 10:00 Czech time.
 
-<p align="center"><img src="obrazky/kalendar-en.webp" width="100%" alt="January 2027 calendar, episodes 1 to 23"></p>
+<p align="center"><img src="obrazky/kalendar-en.webp" width="100%" alt="January 2027 calendar, episodes 1 to 24"></p>
 
 ## Games
 

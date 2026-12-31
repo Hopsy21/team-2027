@@ -3,7 +3,7 @@
 
 **TEAM 2027** is a Czech 3D animated series where characters from the games by Hoppy_Hopsy21 meet. They argue, cook, race, build a planet out of blocks and wait for the year their games come out.
 
-- **20 episodes**, each in Czech and English
+- **21 episodes**, each in Czech and English
 - original 3D sets, animation, music and sound effects
 - an intro and outro in every video, 1920×1080
 
@@ -154,13 +154,21 @@ Versions 2.0 jump out of a magic mirror. And so do the trains.<br>
 <sub>January 20 · 5:07 · <a href="dily/dil-20-en.mp4?raw=true">English</a> · <a href="dily/dil-20-cs.mp4?raw=true">Czech</a></sub>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="dily/dil-21-en.mp4"><img src="obrazky/dil-21.webp" width="100%" alt="Episode 21: Mystery in the library"></a><br>
+<b>21. Mystery in the library</b><br>
+Why did the update happen? Somebody very old interrupts the search.<br>
+<sub>January 21 · 4:01 · <a href="dily/dil-21-en.mp4?raw=true">English</a> · <a href="dily/dil-21-cs.mp4?raw=true">Czech</a></sub>
+</td>
+</tr>
 </table>
 
 ## Calendar
 
 Episode N comes out on January N, 2027 at 10:00 Czech time.
 
-<p align="center"><img src="obrazky/kalendar-en.webp" width="100%" alt="January 2027 calendar, episodes 1 to 20"></p>
+<p align="center"><img src="obrazky/kalendar-en.webp" width="100%" alt="January 2027 calendar, episodes 1 to 21"></p>
 
 ## Games
 

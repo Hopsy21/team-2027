@@ -3,7 +3,7 @@
 
 **TEAM 2027** je český 3D animovaný seriál, ve kterém se potkávají postavy z her od Hoppy_Hopsy21. Hádají se, vaří, závodí, staví planetu z kostek a čekají na rok, kdy jejich hry vyjdou.
 
-- **20 dílů**, každý česky i anglicky
+- **21 dílů**, každý česky i anglicky
 - vlastní 3D scény, animace, hudba a zvuky
 - úvod a závěr v každém videu, rozlišení 1920×1080
 
@@ -154,13 +154,21 @@ Z kouzelného zrcadla vyskakují verze 2.0. A s nimi i vlaky.<br>
 <sub>20. ledna · 5:07 · <a href="dily/dil-20-cs.mp4?raw=true">česky</a> · <a href="dily/dil-20-en.mp4?raw=true">anglicky</a></sub>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="dily/dil-21-cs.mp4"><img src="obrazky/dil-21.webp" width="100%" alt="Díl 21: Záhada v knihovně"></a><br>
+<b>21. Záhada v knihovně</b><br>
+Proč vznikl update? Pátrání vyruší někdo hodně starý.<br>
+<sub>21. ledna · 4:01 · <a href="dily/dil-21-cs.mp4?raw=true">česky</a> · <a href="dily/dil-21-en.mp4?raw=true">anglicky</a></sub>
+</td>
+</tr>
 </table>
 
 ## Kalendář
 
 Díl číslo N vychází N. ledna 2027 v 10:00.
 
-<p align="center"><img src="obrazky/kalendar-cs.webp" width="100%" alt="Kalendář ledna 2027, díly 1 až 20"></p>
+<p align="center"><img src="obrazky/kalendar-cs.webp" width="100%" alt="Kalendář ledna 2027, díly 1 až 21"></p>
 
 ## Hry
 
